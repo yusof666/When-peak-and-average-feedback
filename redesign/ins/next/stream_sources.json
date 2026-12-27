@@ -1,0 +1,20 @@
+[
+  {
+    "id": "394",
+    "title": "Chen, S. (2016). PM2.5 Data of Five Chinese Cities",
+    "url": "https://archive.ics.uci.edu/static/public/394/pm2+5+data+of+five+chinese+cities.zip",
+    "doi": "10.24432/C52K58",
+    "license": "CC BY 4.0",
+    "sha256": "3d1e830a3950fe8c92bd8d034644f91b6185280fe315ee4bc8814b88ef7c303b",
+    "bytes": 3390122
+  },
+  {
+    "id": "274",
+    "title": "Romeu-Guallart, P. & Zamora-Martinez, F. (2014). SML2010",
+    "url": "https://archive.ics.uci.edu/static/public/274/sml2010.zip",
+    "doi": "10.24432/C5RS3S",
+    "license": "CC BY 4.0",
+    "sha256": "c270da7bca968dba4c117c3580b56d49a5031afea5cbf483951aa21f174545fa",
+    "bytes": 206991
+  }
+]

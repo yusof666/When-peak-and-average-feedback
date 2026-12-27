@@ -1,0 +1,531 @@
+{
+  "command": "python redesign/ins/next/audit/check_joint.py",
+  "method": "Fraction arithmetic for tree mixture, budgets, endpoint risks, pmin, piecewise-linear phi bound, dual triangle vertices, full certificates, positive interval gaps and scaling. CSV checked with 2e-14 relative / 1e-15 absolute float tolerance. Independent calculations do not call project implementation; a separate temporary-directory subprocess reruns copies of joint.py and scaling.py solely for reproducibility SHA comparison.",
+  "row_count": 72,
+  "strict_positive": 30,
+  "counterexample_count": 0,
+  "counterexamples": [],
+  "regeneration": {
+    "exit_code": 0,
+    "stdout": "72 certificates 30 strict",
+    "stderr": "",
+    "hashes": {
+      "certificates.json": {
+        "original": "70730b41d4ec6c0e816755b7e990d04c9938225080eec8370db4108b216a66c8",
+        "regenerated": "70730b41d4ec6c0e816755b7e990d04c9938225080eec8370db4108b216a66c8",
+        "equal": true
+      },
+      "frontier.csv": {
+        "original": "1385a368c7f68a3dcce90f6488482e6914fac0fc260895df4eab724008c70307",
+        "regenerated": "1385a368c7f68a3dcce90f6488482e6914fac0fc260895df4eab724008c70307",
+        "equal": true
+      }
+    }
+  },
+  "rows": [
+    {
+      "row": 0,
+      "n": 4,
+      "b": 3,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 1,
+      "n": 4,
+      "b": 3,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 2,
+      "n": 4,
+      "b": 3,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 3,
+      "n": 4,
+      "b": 3,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 4,
+      "n": 4,
+      "b": 4,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 5,
+      "n": 4,
+      "b": 4,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 6,
+      "n": 4,
+      "b": 4,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 7,
+      "n": 4,
+      "b": 4,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 8,
+      "n": 4,
+      "b": 5,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 9,
+      "n": 4,
+      "b": 5,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 10,
+      "n": 4,
+      "b": 5,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 11,
+      "n": 4,
+      "b": 5,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 12,
+      "n": 6,
+      "b": 5,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 13,
+      "n": 6,
+      "b": 5,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 14,
+      "n": 6,
+      "b": 5,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 15,
+      "n": 6,
+      "b": 5,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 16,
+      "n": 6,
+      "b": 6,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 17,
+      "n": 6,
+      "b": 6,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 18,
+      "n": 6,
+      "b": 6,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 19,
+      "n": 6,
+      "b": 6,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 20,
+      "n": 6,
+      "b": 7,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 21,
+      "n": 6,
+      "b": 7,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 22,
+      "n": 6,
+      "b": 7,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 23,
+      "n": 6,
+      "b": 7,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 24,
+      "n": 8,
+      "b": 7,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 25,
+      "n": 8,
+      "b": 7,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 26,
+      "n": 8,
+      "b": 7,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 27,
+      "n": 8,
+      "b": 7,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 28,
+      "n": 8,
+      "b": 8,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 29,
+      "n": 8,
+      "b": 8,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 30,
+      "n": 8,
+      "b": 8,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 31,
+      "n": 8,
+      "b": 8,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 32,
+      "n": 8,
+      "b": 9,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 33,
+      "n": 8,
+      "b": 9,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 34,
+      "n": 8,
+      "b": 9,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 35,
+      "n": 8,
+      "b": 9,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 36,
+      "n": 10,
+      "b": 9,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 37,
+      "n": 10,
+      "b": 9,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 38,
+      "n": 10,
+      "b": 9,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 39,
+      "n": 10,
+      "b": 9,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 40,
+      "n": 10,
+      "b": 10,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 41,
+      "n": 10,
+      "b": 10,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 42,
+      "n": 10,
+      "b": 10,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 43,
+      "n": 10,
+      "b": 10,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 44,
+      "n": 10,
+      "b": 11,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 45,
+      "n": 10,
+      "b": 11,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 46,
+      "n": 10,
+      "b": 11,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 47,
+      "n": 10,
+      "b": 11,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 48,
+      "n": 12,
+      "b": 11,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 49,
+      "n": 12,
+      "b": 11,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 50,
+      "n": 12,
+      "b": 11,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 51,
+      "n": 12,
+      "b": 11,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 52,
+      "n": 12,
+      "b": 12,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 53,
+      "n": 12,
+      "b": 12,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 54,
+      "n": 12,
+      "b": 12,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 55,
+      "n": 12,
+      "b": 12,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 56,
+      "n": 12,
+      "b": 13,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 57,
+      "n": 12,
+      "b": 13,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 58,
+      "n": 12,
+      "b": 13,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 59,
+      "n": 12,
+      "b": 13,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 60,
+      "n": 14,
+      "b": 13,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 61,
+      "n": 14,
+      "b": 13,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 62,
+      "n": 14,
+      "b": 13,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 63,
+      "n": 14,
+      "b": 13,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 64,
+      "n": 14,
+      "b": 14,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 65,
+      "n": 14,
+      "b": 14,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 66,
+      "n": 14,
+      "b": 14,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 67,
+      "n": 14,
+      "b": 14,
+      "c": "2",
+      "errors": []
+    },
+    {
+      "row": 68,
+      "n": 14,
+      "b": 15,
+      "c": "1/4",
+      "errors": []
+    },
+    {
+      "row": 69,
+      "n": 14,
+      "b": 15,
+      "c": "1/2",
+      "errors": []
+    },
+    {
+      "row": 70,
+      "n": 14,
+      "b": 15,
+      "c": "1",
+      "errors": []
+    },
+    {
+      "row": 71,
+      "n": 14,
+      "b": 15,
+      "c": "2",
+      "errors": []
+    }
+  ]
+}

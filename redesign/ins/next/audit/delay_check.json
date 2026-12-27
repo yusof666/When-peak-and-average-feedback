@@ -1,0 +1,133 @@
+{
+  "command": "python redesign/ins/next/audit/check_delay.py",
+  "method": "Enumerate all d-subsets and all singleton/two-candidate h-set codebooks (allow identical pairs), compare total intersections exactly. For h=2, exact branch-and-bound set cover chooses available edges so every (d-L)-subset of available vertices contains an edge; derived equivalence to coverage of all supports. The candidate balanced disjoint cliques supply a feasible incumbent; pruning uses only an admissible count lower bound. Large construction checks all 1820 size-12 supports per feasible L.",
+  "scope": "m=3..7, d=1..m-1, h=1..m-1, L=0..m-h; plus m=16,d=12,h=2,L=0..14 coverage only",
+  "small_parameter_cases": 355,
+  "enumerated_codebooks": 19308,
+  "graph_cases": 35,
+  "unique_graph_problems": 15,
+  "graph_search_states_summed_by_case": 365,
+  "counterexample_count": 0,
+  "counterexamples": [],
+  "large_checks": [
+    {
+      "L": 0,
+      "feasible": true,
+      "v": 16,
+      "s": 11,
+      "messages": 5,
+      "supports": 1820,
+      "uncovered": 0
+    },
+    {
+      "L": 1,
+      "feasible": true,
+      "v": 15,
+      "s": 10,
+      "messages": 5,
+      "supports": 1820,
+      "uncovered": 0
+    },
+    {
+      "L": 2,
+      "feasible": true,
+      "v": 14,
+      "s": 9,
+      "messages": 5,
+      "supports": 1820,
+      "uncovered": 0
+    },
+    {
+      "L": 3,
+      "feasible": true,
+      "v": 13,
+      "s": 8,
+      "messages": 5,
+      "supports": 1820,
+      "uncovered": 0
+    },
+    {
+      "L": 4,
+      "feasible": true,
+      "v": 12,
+      "s": 7,
+      "messages": 5,
+      "supports": 1820,
+      "uncovered": 0
+    },
+    {
+      "L": 5,
+      "feasible": true,
+      "v": 11,
+      "s": 6,
+      "messages": 5,
+      "supports": 1820,
+      "uncovered": 0
+    },
+    {
+      "L": 6,
+      "feasible": true,
+      "v": 10,
+      "s": 5,
+      "messages": 5,
+      "supports": 1820,
+      "uncovered": 0
+    },
+    {
+      "L": 7,
+      "feasible": true,
+      "v": 9,
+      "s": 4,
+      "messages": 6,
+      "supports": 1820,
+      "uncovered": 0
+    },
+    {
+      "L": 8,
+      "feasible": true,
+      "v": 8,
+      "s": 3,
+      "messages": 7,
+      "supports": 1820,
+      "uncovered": 0
+    },
+    {
+      "L": 9,
+      "feasible": true,
+      "v": 7,
+      "s": 2,
+      "messages": 9,
+      "supports": 1820,
+      "uncovered": 0
+    },
+    {
+      "L": 10,
+      "feasible": true,
+      "v": 6,
+      "s": 1,
+      "messages": 15,
+      "supports": 1820,
+      "uncovered": 0
+    },
+    {
+      "L": 11,
+      "feasible": false,
+      "reason": "s <= 0; some 12-subsets contain fewer than two available indices"
+    },
+    {
+      "L": 12,
+      "feasible": false,
+      "reason": "s <= 0; some 12-subsets contain fewer than two available indices"
+    },
+    {
+      "L": 13,
+      "feasible": false,
+      "reason": "s <= 0; some 12-subsets contain fewer than two available indices"
+    },
+    {
+      "L": 14,
+      "feasible": false,
+      "reason": "s <= 0; some 12-subsets contain fewer than two available indices"
+    }
+  ]
+}

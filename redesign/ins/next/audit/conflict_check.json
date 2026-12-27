@@ -1,0 +1,58 @@
+{
+  "rows": 6,
+  "strict_separations": 6,
+  "counterexample_count": 0,
+  "counterexamples": [],
+  "reproduction": {
+    "exit_code": 0,
+    "original_sha256": "5ab0888beb8e2cfee45954a864eab3b89dc92a8708f49c14933d7a50b506df34",
+    "regenerated_sha256": "5ab0888beb8e2cfee45954a864eab3b89dc92a8708f49c14933d7a50b506df34",
+    "equal": true,
+    "stderr_tail": ""
+  },
+  "details": [
+    {
+      "n": 4,
+      "b": 3,
+      "errors": [],
+      "separation": 1.4014984797319333e-05,
+      "relative_floor": 0.9304288956495561
+    },
+    {
+      "n": 6,
+      "b": 5,
+      "errors": [],
+      "separation": 2.889355844556293e-07,
+      "relative_floor": 0.9761490186159871
+    },
+    {
+      "n": 8,
+      "b": 7,
+      "errors": [],
+      "separation": 4.841984804547421e-09,
+      "relative_floor": 0.9921705254000414
+    },
+    {
+      "n": 10,
+      "b": 9,
+      "errors": [],
+      "separation": 7.708094623837481e-11,
+      "relative_floor": 0.997558534004304
+    },
+    {
+      "n": 12,
+      "b": 11,
+      "errors": [],
+      "separation": 1.2104406710734795e-12,
+      "relative_floor": 0.9992676654949688
+    },
+    {
+      "n": 14,
+      "b": 13,
+      "errors": [],
+      "separation": 1.8938556209171566e-14,
+      "relative_floor": 0.9997863899227024
+    }
+  ],
+  "method": "Independent Fraction arithmetic; risk endpoints, feasible hard and mean constructions, qmax and dual vertex bound, zero/full certificates and separation ratio. Separately reruns copies in a temporary directory without solver."
+}

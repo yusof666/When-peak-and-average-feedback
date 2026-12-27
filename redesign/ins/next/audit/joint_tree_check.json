@@ -1,0 +1,22 @@
+{
+  "max_depth": 4,
+  "depth_multiset_counts": {
+    "0": 1,
+    "1": 2,
+    "2": 4,
+    "3": 10,
+    "4": 36
+  },
+  "tree_shapes_checked": 53,
+  "coverage_cases": 109698,
+  "construction_parameter_cases": 912,
+  "direction_checks": 15496,
+  "largest_slack": "115/8",
+  "counterexample_count": 0,
+  "counterexamples": [],
+  "method": "Exact Fraction. Full binary tree depth multisets deduplicated recursively; for each feasible hit count, fill shallow leaves to h and assign all non-hits to a shallowest leaf. Construction tested for each direction under all cyclic shifts, which give uniform location marginals.",
+  "limitations": [
+    "The count-preserving leaf assignment is used as the stated shortest-cost rule; its optimality is not separately enumerated over all assignments.",
+    "Uniform cyclic shifts reproduce the relevant per-direction marginals; arbitrary joint permutation statistics are not checked."
+  ]
+}

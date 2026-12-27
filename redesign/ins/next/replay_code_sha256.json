@@ -1,0 +1,9 @@
+{
+  "telemetry.py": "f456e818bf5fbc7d32b2f6c24511be403e1dc857d08ec6fd504c1e0ecef15cfc",
+  "analysis.py": "ee723129a2d2a9cba6daf9354dd467765349ebfa327d1920ec6d87009a05a3b8",
+  "stream_v3.py": "140ee632a1be57ba35f71da714b4e680a0758e27bec4bdc2437e820a36dedaf0",
+  "sources.json": "5d668592d22aa90f5860b74fe5a6e1fb61cf8e0b27b64f4620337468911ff119",
+  "extra_sources.json": "1cbe3fa2ea117d7006527060d0a69af346ca6fb5cd283b808c8f95f537eeb6f5",
+  "stream_sources.json": "fb9dcc061d6b3c6bcb20864941b0e6777f98f3181a1ce23201c8ebe9e9b1e3c3",
+  "requirements.txt": "5df1ea9f539139c3692d6a51971f5e94b66ed3f2806055a8f7352f5c5d7fc03d"
+}

@@ -1,0 +1,330 @@
+{
+  "results": [
+    {
+      "challenge": false,
+      "m": 4,
+      "d": 1,
+      "B": 2,
+      "supports": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "worlds": 128,
+      "checks": [
+        {
+          "L": 0,
+          "messages": "0",
+          "actual": "916489/500000",
+          "candidate": "916489/500000",
+          "difference": "0"
+        },
+        {
+          "L": 0,
+          "messages": "1",
+          "actual": "916489/500000",
+          "candidate": "916489/500000",
+          "difference": "0"
+        },
+        {
+          "L": 0,
+          "messages": "full",
+          "actual": "916489/500000",
+          "candidate": "916489/500000",
+          "difference": "0"
+        },
+        {
+          "L": 1,
+          "messages": "0",
+          "actual": "916489/500000",
+          "candidate": "916489/500000",
+          "difference": "0"
+        },
+        {
+          "L": 1,
+          "messages": "1",
+          "actual": "916489/500000",
+          "candidate": "916489/500000",
+          "difference": "0"
+        },
+        {
+          "L": 1,
+          "messages": "full",
+          "actual": "916489/500000",
+          "candidate": "916489/500000",
+          "difference": "0"
+        }
+      ],
+      "calls": {
+        "leaf": 88,
+        "query": 2295,
+        "partitions": 1143
+      }
+    },
+    {
+      "challenge": false,
+      "m": 4,
+      "d": 2,
+      "B": 3,
+      "supports": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "worlds": 192,
+      "checks": [
+        {
+          "L": 0,
+          "messages": "0",
+          "actual": "182969/180000",
+          "candidate": "182969/180000",
+          "difference": "0"
+        },
+        {
+          "L": 0,
+          "messages": "1",
+          "actual": "182969/180000",
+          "candidate": "182969/180000",
+          "difference": "0"
+        },
+        {
+          "L": 0,
+          "messages": "full",
+          "actual": "182969/180000",
+          "candidate": "182969/180000",
+          "difference": "0"
+        },
+        {
+          "L": 2,
+          "messages": "0",
+          "actual": "182969/180000",
+          "candidate": "182969/180000",
+          "difference": "0"
+        },
+        {
+          "L": 2,
+          "messages": "1",
+          "actual": "182969/180000",
+          "candidate": "182969/180000",
+          "difference": "0"
+        },
+        {
+          "L": 2,
+          "messages": "full",
+          "actual": "182969/180000",
+          "candidate": "182969/180000",
+          "difference": "0"
+        }
+      ],
+      "calls": {
+        "leaf": 320,
+        "query": 135135,
+        "partitions": 67551
+      }
+    },
+    {
+      "challenge": true,
+      "m": 4,
+      "d": 1,
+      "B": 3,
+      "supports": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "worlds": 128,
+      "checks": [
+        {
+          "L": 0,
+          "messages": "0",
+          "actual": "319/200",
+          "candidate": "319/200",
+          "difference": "0"
+        },
+        {
+          "L": 0,
+          "messages": "1",
+          "actual": "119/100",
+          "candidate": "119/100",
+          "difference": "0"
+        },
+        {
+          "L": 0,
+          "messages": "full",
+          "actual": "119/100",
+          "candidate": "119/100",
+          "difference": "0"
+        },
+        {
+          "L": 1,
+          "messages": "0",
+          "actual": "319/200",
+          "candidate": "319/200",
+          "difference": "0"
+        },
+        {
+          "L": 1,
+          "messages": "1",
+          "actual": "557/400",
+          "candidate": "557/400",
+          "difference": "0"
+        },
+        {
+          "L": 1,
+          "messages": "full",
+          "actual": "557/400",
+          "candidate": "557/400",
+          "difference": "0"
+        },
+        {
+          "L": 2,
+          "messages": "0",
+          "actual": "319/200",
+          "candidate": "319/200",
+          "difference": "0"
+        },
+        {
+          "L": 2,
+          "messages": "1",
+          "actual": "319/200",
+          "candidate": "319/200",
+          "difference": "0"
+        },
+        {
+          "L": 2,
+          "messages": "full",
+          "actual": "319/200",
+          "candidate": "319/200",
+          "difference": "0"
+        }
+      ],
+      "calls": {
+        "leaf": 224,
+        "query": 8415,
+        "partitions": 4191
+      }
+    },
+    {
+      "challenge": true,
+      "m": 4,
+      "d": 2,
+      "B": 3,
+      "supports": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "worlds": 192,
+      "checks": [
+        {
+          "L": 0,
+          "messages": "0",
+          "actual": "23/25",
+          "candidate": "23/25",
+          "difference": "0"
+        },
+        {
+          "L": 0,
+          "messages": "1",
+          "actual": "13/20",
+          "candidate": "13/20",
+          "difference": "0"
+        },
+        {
+          "L": 0,
+          "messages": "full",
+          "actual": "19/50",
+          "candidate": "19/50",
+          "difference": "0"
+        },
+        {
+          "L": 1,
+          "messages": "0",
+          "actual": "23/25",
+          "candidate": "23/25",
+          "difference": "0"
+        },
+        {
+          "L": 1,
+          "messages": "1",
+          "actual": "13/20",
+          "candidate": "13/20",
+          "difference": "0"
+        },
+        {
+          "L": 1,
+          "messages": "full",
+          "actual": "13/20",
+          "candidate": "13/20",
+          "difference": "0"
+        },
+        {
+          "L": 2,
+          "messages": "0",
+          "actual": "23/25",
+          "candidate": "23/25",
+          "difference": "0"
+        },
+        {
+          "L": 2,
+          "messages": "1",
+          "actual": "23/25",
+          "candidate": "23/25",
+          "difference": "0"
+        },
+        {
+          "L": 2,
+          "messages": "full",
+          "actual": "23/25",
+          "candidate": "23/25",
+          "difference": "0"
+        }
+      ],
+      "calls": {
+        "leaf": 320,
+        "query": 135135,
+        "partitions": 67551
+      }
+    }
+  ],
+  "counterexample_count": 0,
+  "counterexamples": [],
+  "elapsed_seconds": 4.028,
+  "note": "All probabilities, values and comparisons exact Fraction. Binary message can occur immediately after the special query or after additional ordinary queries. Full message reveals special record."
+}

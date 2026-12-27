@@ -1,0 +1,39 @@
+{
+  "certificates": 220,
+  "families": 44,
+  "modes": {
+    "zero": 44,
+    "one": 44,
+    "mean1/8": 44,
+    "mean1/2": 44,
+    "full": 44
+  },
+  "polygon_vertices_evaluated": 1960,
+  "maximum_width_exact": "1777105429314994260701827197847055208749119973602821031736499751/222547044978766263175234560000000000000000000000000000000000000000000",
+  "maximum_width_float": 7.985302296350653e-06,
+  "max_stored_width_float_error": 0.0,
+  "stored_lower_overstatements": 0,
+  "maximum_lower_overstatement": 0.0,
+  "affected": [],
+  "strict_separation_from_zero": {
+    "one": 22,
+    "mean1/8": 22,
+    "mean1/2": 22,
+    "full": 22
+  },
+  "exact_equal_intervals": {
+    "one": 22,
+    "mean1/8": 22,
+    "mean1/2": 22,
+    "full": 22
+  },
+  "unresolved_interval_comparisons": {},
+  "threshold_cases": 110,
+  "counterexample_count": 0,
+  "counterexamples": [],
+  "prior_diagnostic_correction": "The first audit incorrectly admitted c below group size as zero-cost actions and reported 33 false lower-bound discrepancies. This is corrected by restricting each c range to its group size through m.",
+  "limitations": [
+    "Huffman reconstruction uses the concentrated group partition, whose optimality is not independently proved here.",
+    "Unbiasedness checks follow the paper branch identities and do not enumerate all populations."
+  ]
+}
